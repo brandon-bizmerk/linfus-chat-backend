@@ -1,0 +1,106 @@
+{
+  "workspace": {
+    "name": "bizmerk"
+  },
+  "users": [
+    {
+      "id": "usr_fixtureowner0001",
+      "name": "Dueña",
+      "email": "owner@fixture.test",
+      "pw": "0123456789abcdef0123456789abcdef:ec1b8fec9c70b8c76383df5e143d464fe849c6ee1e0913191f5522f9b1dad65bc7e07ce2b1d5e16bb9608232d868bede7c67825bf7a630245c384fb626ea29c0",
+      "role": "owner",
+      "createdAt": 1790000000000
+    },
+    {
+      "id": "usr_fixturemember001",
+      "name": "Miembro",
+      "email": "member@fixture.test",
+      "pw": "0123456789abcdef0123456789abcdef:ec1b8fec9c70b8c76383df5e143d464fe849c6ee1e0913191f5522f9b1dad65bc7e07ce2b1d5e16bb9608232d868bede7c67825bf7a630245c384fb626ea29c0",
+      "role": "member",
+      "createdAt": 1790000000000
+    }
+  ],
+  "sessions": {
+    "74cd708eba8de7a6957a61a19305c43b4909406cd44711b35dda834d2e4c8aed": {
+      "userId": "usr_fixtureowner0001",
+      "at": 1790000000000
+    }
+  },
+  "channels": [
+    {
+      "id": "cnv_fixturegeneral01",
+      "name": "general",
+      "type": "public",
+      "members": [
+        "usr_fixtureowner0001",
+        "usr_fixturemember001"
+      ],
+      "createdBy": "usr_fixtureowner0001",
+      "createdAt": 1790000000000,
+      "isDefault": true
+    },
+    {
+      "id": "cnv_fixturerandom001",
+      "name": "random",
+      "type": "public",
+      "members": [
+        "usr_fixtureowner0001",
+        "usr_fixturemember001"
+      ],
+      "createdBy": "usr_fixtureowner0001",
+      "createdAt": 1790000000000,
+      "isDefault": true
+    },
+    {
+      "id": "cnv_fixturedm0000001",
+      "name": "",
+      "type": "dm",
+      "members": [
+        "usr_fixtureowner0001",
+        "usr_fixturemember001"
+      ],
+      "createdBy": "usr_fixtureowner0001",
+      "createdAt": 1790000000000
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_fixturehello0001",
+      "channelId": "cnv_fixturegeneral01",
+      "userId": "usr_fixtureowner0001",
+      "text": "Bienvenidos a Bizmerk",
+      "parentId": null,
+      "at": 1790000000001,
+      "reactions": {},
+      "files": []
+    },
+    {
+      "id": "msg_fixturedm0000001",
+      "channelId": "cnv_fixturedm0000001",
+      "userId": "usr_fixturemember001",
+      "text": "hola",
+      "parentId": null,
+      "at": 1790000000002,
+      "reactions": {},
+      "files": []
+    }
+  ],
+  "files": [],
+  "reads": {
+    "usr_fixtureowner0001": {
+      "cnv_fixturegeneral01": 1790000000001
+    }
+  },
+  "invites": [
+    {
+      "tokenHash": "fb3ea73a64021f1b4fd60c98eae948a4348d7111d9a60ca410319d02cb31aac4",
+      "role": "member",
+      "channelIds": [],
+      "by": "usr_fixtureowner0001",
+      "expires": 1790086400000,
+      "used": false,
+      "at": 1790000000000
+    }
+  ],
+  "resets": []
+}

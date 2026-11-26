@@ -1,0 +1,42 @@
+{
+  "name": "linfus-chat-backend",
+  "version": "2.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-global-setup=test/global-setup.js \"test/**/*.test.js\"",
+    "test:core": "node --test --test-global-setup=test/global-setup.js \"test/core/*.test.js\"",
+    "reset-password": "node reset-password.js",
+    "backup": "node backup.js",
+    "test:one": "node --test --test-global-setup=test/global-setup.js",
+    "check:await": "node scripts/check-await.js",
+    "migrate:sqlite": "node scripts/sqlite-to-postgres.js",
+    "migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.128.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "embedded-postgres": "^17.5.0-beta.15",
+    "emojibase-data": "^17.0.0",
+    "express": "^5.1.0",
+    "fflate": "^0.8.3",
+    "highlight.js": "^11.12.0",
+    "multer": "^2.0.2",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.1",
+    "unpdf": "1.9.0",
+    "web-push": "^3.6.7",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5",
+    "playwright-core": "^1.63.0",
+    "socket.io-client": "^4.8.3"
+  },
+  "description": "Bizmerk — chat privado para tu equipo y tus clientes (PostgreSQL)",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

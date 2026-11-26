@@ -1,0 +1,15 @@
+node_modules
+data
+.data-snapshot
+tmp
+respaldos
+*.bkz
+*.log
+.env
+.env.*
+config.json
+.git
+test
+docs
+*.bat
+tools
